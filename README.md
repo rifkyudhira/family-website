@@ -1,61 +1,49 @@
-# Family website
+# Family — Crypto Wallet Landing Page
 
-Responsive homepage built with Next.js App Router, TypeScript, and Tailwind CSS 4. Uses the original Family illustrations, SVG icons, local Mattone headline fonts, and local Montserrat body font.
+A landing-page redesign for Family, bringing the wallet's playful visual identity into a responsive web experience. The project combines bold typography, expressive characters, product imagery, and motion to make exploring crypto feel approachable.
 
 ## Live preview
 
-[View the website](https://family-wallet-site.pages.dev/)
+[Explore the website →](https://family-wallet-site.pages.dev/)
 
-## Run locally
+![Family wallet landing-page illustration with three phones and playful characters](public/images/illustration%20hero.png)
 
-```sh
-npm install
-npm run dev
-```
+## Project overview
 
-Open http://localhost:3000.
+The website introduces Family's wallet experience through a clear journey: discover the product, explore its capabilities, learn more, and find the download action. Product screenshots ground the story, while colorful illustrations give each section its own personality.
 
-## Validate and build
+The work focuses on visual design, responsive composition, and interaction design, translating the landing-page concept into a functioning website across desktop, tablet, and mobile.
 
-```sh
-npm run typecheck
-npm run build
-```
+## Design direction
 
-The build exports a static site to `out/`. For a production preview, serve that folder with any static web server. To use `next start` instead, remove `output: 'export'` in `next.config.ts` and rebuild.
+- **Bold and readable:** Mattone headlines paired with Montserrat body text establish a clear hierarchy.
+- **Warm and colorful:** bright blue actions, soft neutral surfaces, and colorful artwork balance clarity with personality.
+- **Product-led storytelling:** phone screenshots sit alongside approachable explanations of the wallet's capabilities.
+- **Consistent details:** rounded cards, pill-shaped buttons, capability tags, and generous spacing connect the page into one visual system.
 
-## Edit
+## Experience highlights
 
-- `app/page.tsx`: homepage sections, navigation, links, articles, and testimonials.
-- `app/globals.css`: layout, typography, responsive rules, and design tokens.
-- `app/layout.tsx`: local fonts and page metadata.
-- `public/`: original supplied design assets.
-
-Desktop composition follows the 1440px reference; mobile stacking follows the 392px reference. The main mobile breakpoint is 768px. Navigation dropdowns, mobile navigation, and carousel controls work without external services.
-
-Article and testimonial text is transcribed from the supplied design as sample content. Portrait assets were not supplied, so testimonial avatars use initials. External destinations use Family’s main website or relevant branded links and should be reviewed before launch; the App Store and individual article URLs were not supplied.
+- An animated hero with character gestures, twinkling stars, and floating decorative elements.
+- A three-column benefits marquee with alternating movement and card colors.
+- Six feature cards introducing sending and receiving, swaps, NFTs, privacy, self-custody, and WalletConnect.
+- Dedicated NFT and watch-wallet sections with scroll-responsive diamond illustrations.
+- Article cards, a continuous testimonial track, and a closing download section.
+- A staggered opening sequence and component-level scroll reveals, with reduced-motion support and keyboard-accessible navigation.
 
 ## Design system
 
-See [design.md](design.md) for foundations, atoms, molecules, organisms, page composition, responsive rules, and motion behavior.
+The project is documented through an atomic design perspective, connecting visual foundations to atoms, molecules, organisms, and complete page layouts.
 
-## Interaction behavior
+[Read the design system →](design.md)
 
-The opening fades in navbar → illustration → headline → body → buttons, with 140ms between starts. Below the hero, individual UI details reveal once using a 560ms entrance and 75ms local stagger. Marquees stay visible without scroll-entry effects.
+## Project information
 
-Buttons lift on hover without changing their background. Main buttons fade in a shadow; icon-and-label actions widen their internal gap. Dropdowns and mobile navigation support outside dismissal, Escape, and keyboard focus.
+| | |
+| --- | --- |
+| Project type | Responsive landing-page redesign |
+| Focus | Visual design, product storytelling, and motion |
+| Built with | Next.js, TypeScript, and Tailwind CSS |
+| Hosting | Cloudflare Pages |
+| Creator | [Maulana Rifky Yudhira](https://github.com/rifkyudhira) |
 
-Hero artwork uses independent vector layers over static phone screenshots. Feature illustrations animate selected SVG groups, and spotlight diamonds respond to scrolling. Loops pause automatically offscreen and in hidden tabs. Reduced-motion preferences disable the motion; there are no visible animation pause controls.
-
-Articles use native horizontal scrolling, scroll snap, arrow controls, and left/right keyboard navigation. Reviews loop as a continuous track and also pause on hover or keyboard focus. Decorative review duplicates are hidden from assistive technology; reduced motion leaves a manually scrollable row of original reviews.
-
-## Cloudflare Pages
-
-The project already exports a static site. When importing this repository into Cloudflare Pages, use:
-
-- Production branch: `main`
-- Build command: `npm run build`
-- Build output directory: `out`
-- Root directory: repository root
-
-See Cloudflare's [Next.js static export guide](https://developers.cloudflare.com/pages/framework-guides/nextjs/deploy-a-static-nextjs-site/). A Git-connected Pages project can rebuild automatically after pushes to its production branch.
+Family branding, product screenshots, and character illustrations provide the visual foundation for the project. Article and testimonial content serves as sample landing-page content.
