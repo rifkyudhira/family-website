@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="54" viewBox="1390 63 52 54" fill="none"><ellipse cx="34.8268" cy="20.9463" rx="34.8268" ry="20.9463" transform="matrix(-0.962111 0.272659 0.272659 0.962111 1455.14 62.3376)" fill="#FFB00C" />
+<ellipse cx="34.8268" cy="20.9463" rx="34.8268" ry="20.9463" transform="matrix(-0.962111 0.272659 0.272659 0.962111 1453.91 58.0083)" fill="#FFCD6C" />
+<mask id="mask1_2013_1302" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="1392" y="65" width="69" height="45">
+<ellipse cx="34.8268" cy="20.9463" rx="34.8268" ry="20.9463" transform="matrix(-0.962111 0.272659 0.272659 0.962111 1453.91 58.0083)" fill="#FFCD6C" />
+</mask>
+<g mask="url(#mask1_2013_1302)">
+<path d="M1441.43 54.9416L1412.04 63.2719L1411.59 123.193L1440.99 114.863L1441.43 54.9416Z" fill="white" fill-opacity="0.2" />
+</g>
+<defs>
+<clipPath id="clip0_2013_1302">
+<rect width="1440" height="617" fill="white" />
+</clipPath>
+</defs>
+</svg>
