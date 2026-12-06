@@ -2,6 +2,10 @@
 
 Responsive homepage built with Next.js App Router, TypeScript, and Tailwind CSS 4. Uses the original Family illustrations, SVG icons, local Mattone headline fonts, and local Montserrat body font.
 
+## Live preview
+
+[View the website](https://family-wallet-site.pages.dev/)
+
 ## Run locally
 
 ```sh
